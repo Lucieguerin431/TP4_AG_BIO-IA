@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AlgoGen - BIO IA</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="controls">
+      <button id="btn-next">Next generation</button>
+      <button id="btn-random">Randomize population</button>
+      <label>
+        Population:
+        <input id="pop-size" type="number" min="6" max="72" value="24"/>
+      </label>
+      <div>Génération: <span id="gen">0</span></div>
+      <div>Sélection: <span id="sel-count">0</span></div>
+      <div class="hint">Clique sur les créatures pour sélectionner (ctrl+click pour multilple)</div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
